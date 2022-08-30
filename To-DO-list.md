@@ -4,3 +4,4 @@ Cose da fare:
 * creare menu per navigazione
 * condivisione note
   * condivisione publica o protetta
+* evolvere tris per gioco online tra due utenti
