@@ -3,5 +3,5 @@ Cose da fare:
 * loggare utente dopo registrazione (fatto)
 * creare menu per navigazione (fatto, da abbellire)
 * condivisione note
-  * condivisione publica o protetta
+  * condivisione publica o protetta, (In Progress: pagine di visione fatte, manca il bottone per la condivisione, magari implementare scadenza password)
 * evolvere tris per gioco online tra due utenti
